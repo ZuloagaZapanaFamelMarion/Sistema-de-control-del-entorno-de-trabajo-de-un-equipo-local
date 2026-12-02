@@ -1,0 +1,34 @@
+{
+  "nombre": "Caso B. El mismo uso, con el servidor al límite",
+  "cupo_servidor_gb": 210,
+  "equipos": [
+    {
+      "id": "EQ-01",
+      "cuenta": "ana.rios",
+      "rol": "Programadora",
+      "usado_gb": 82,
+      "cupo_gb": 100
+    },
+    {
+      "id": "EQ-02",
+      "cuenta": "luis.paz",
+      "rol": "Personal de oficina",
+      "usado_gb": 96,
+      "cupo_gb": 100
+    },
+    {
+      "id": "EQ-03",
+      "cuenta": "maria.sol",
+      "rol": "Técnica de soporte",
+      "usado_gb": 30,
+      "cupo_gb": 100
+    },
+    {
+      "id": "EQ-04",
+      "cuenta": null,
+      "rol": null,
+      "usado_gb": 0,
+      "cupo_gb": 100
+    }
+  ]
+}
